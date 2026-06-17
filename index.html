@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>WA Felzz</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    body {
+      background: linear-gradient(145deg, #0b0b1a, #1a0b2e);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+    .card {
+      max-width: 420px;
+      width: 100%;
+      background: rgba(255,255,255,0.04);
+      backdrop-filter: blur(10px);
+      border-radius: 40px;
+      padding: 35px 25px 30px;
+      border: 1px solid rgba(255,255,255,0.08);
+      box-shadow: 0 20px 60px rgba(0,0,0,0.7);
+      text-align: center;
+    }
+    .icon-wa {
+      font-size: 4.5em;
+      margin-bottom: 10px;
+      display: block;
+    }
+    h1 {
+      color: white;
+      font-size: 2em;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+    h1 span {
+      background: linear-gradient(135deg, #a855f7, #7c3aed);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .sub {
+      color: #b7b7d6;
+      margin: 6px 0 20px;
+      font-size: 0.9em;
+    }
+    .nomor-box {
+      background: rgba(255,255,255,0.06);
+      padding: 16px 18px;
+      border-radius: 20px;
+      border: 1px solid rgba(168,85,247,0.3);
+      margin-bottom: 22px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .nomor-box .nomor {
+      color: white;
+      font-size: 1.2em;
+      font-weight: 600;
+      letter-spacing: 1px;
+    }
+    .btn-wa {
+      display: inline-block;
+      background: linear-gradient(135deg, #25D366, #128C7E);
+      color: white;
+      padding: 16px 30px;
+      border-radius: 50px;
+      font-size: 1.1em;
+      font-weight: 700;
+      text-decoration: none;
+      transition: 0.3s;
+      box-shadow: 0 8px 30px rgba(37, 211, 102, 0.3);
+      width: 100%;
+      max-width: 300px;
+    }
+    .btn-wa:hover {
+      transform: scale(1.03);
+      box-shadow: 0 12px 40px rgba(37, 211, 102, 0.5);
+    }
+    .btn-wa i {
+      margin-right: 10px;
+    }
+    .footer {
+      margin-top: 20px;
+      color: #6b6b8a;
+      font-size: 0.75em;
+      border-top: 1px solid rgba(255,255,255,0.05);
+      padding-top: 16px;
+    }
+    .status {
+      color: #22c55e;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      margin-top: 10px;
+    }
+    .status::before {
+      content: "●";
+      font-size: 1.2em;
+      animation: blink 1.5s infinite;
+    }
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.2; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="card">
+  
+  <!-- ICON WA -->
+  <span class="icon-wa">💬</span>
+
+  <!-- JUDUL -->
+  <h1>Felzz<span>Store</span></h1>
+  <p class="sub">⚡ Fast Response • 24/7</p>
+
+  <!-- NOMOR WA -->
+  <div class="nomor-box">
+    <span class="nomor">📱 6285135804823</span>
+  </div>
+
+  <!-- TOMBOL CHAT -->
+  <a href="https://wa.me/6285135804823?text=Halo%20FelzzStore%2C%20saya%20mau%20order%20" 
+     target="_blank" 
+     class="btn-wa">
+     💬 Chat Sekarang
+  </a>
+
+  <!-- STATUS -->
+  <div class="status">Online / Siap Transaksi</div>
+
+  <!-- FOOTER -->
+  <div class="footer">
+    🔥 Klik tombol di atas untuk langsung chat WhatsApp
+  </div>
+
+</div>
+
+</body>
+</html>
